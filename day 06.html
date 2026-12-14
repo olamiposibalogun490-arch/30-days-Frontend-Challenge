@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+    <style>
+        body{
+            font-family: 'Times New Roman', Times, serif; background-color: aquamarine;
+        }
+        form{
+            background-color: azure;
+        }
+        button{
+            background-color: gray;
+        }
+        fieldset{
+            background-color: beige;
+        }
+        h1{
+            align-content: center; background-color: cadetblue; font-size: large;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><center>STUDENTS FORM</center></h1>
+        <P>It's compulsory for <em>every student</em> to fill this form.</P>
+    </header>
+    <main>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>STUDENT ID</legend>
+            <label for="full name">FULL NAME:</label>
+            <input type="text" id="full name" name="full name" required placeholder="eg Balogun Olamiposi">
+            <br>
+            <label for="E-mail">E-MAIL:</label>
+            <input type="email" id="E-mail" name="E-mail" required placeholder="balogunolamiposi490@gmail.com">
+            <br>
+        </fieldset>
+        <fieldset>
+            <legend>PERSONAL INFO</legend>
+            <label for="password">PASSWORD:</label>
+            <input type="password" id="password" name="password" required>
+            <br>
+            <label for="DOB">DATE OF BIRTH:</label>
+            <input type="date" id="DOB" name="DOB" required>
+            <br>
+            <p>GENDER</p>
+            <label for="MALE">MALE</label>
+            <input type="radio" id="MALE" name="MALE">
+            <BR>
+                <label for="FEMALE">FEMALE</label>
+                <input type="radio" id="FEMALE" name="FEMALE">
+        </fieldset>
+        <fieldset>
+            <legend>CHOOSE COURSE</legend>
+            <label for="COURSE">COURSE:</label>
+            <select id="COURSE" name="COURSE" required>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+            <p>INTERESTS:</p>
+            <label for="music">MUSIC:</label>
+            <input type="checkbox" id="music" name="interests" value="music">
+            <br>
+<label for="coding">coding</label>
+<input type="checkbox" id="coding " name="interests" value="coding">
+<br>
+<label for="message">Message</label>
+<textarea id="message" name="message" placeholder="Tell us a bit about yourself..." cols="30" rows="4"></textarea>
+<br>
+        </fieldset>
+        <button type="submit">SUBMIT</button>
+        <br>
+        <button type="reset">RESET</button>
+    </form>
+    </main>
+</body>
+</html>
